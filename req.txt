@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-docx
+pywin32
+python-multipart
+playwright
